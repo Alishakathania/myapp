@@ -19,6 +19,7 @@ import WomenProduct from "./pages/WomenProduct";
 import PageHeader from "./components/PageTitle";
 import Kid from "./pages/Kid";
 import CartPage from "./pages/CartPage";
+import WishList from "./pages/WishList";
  
 
 function App() {
@@ -40,6 +41,7 @@ function App() {
           <Route path="/women" element={<WomenProduct />} />
           <Route path="/kid" element={<Kid />} />
           <Route path="/cart" element={<CartPage/>} />
+          <Route path="/wish" element={<WishList/>} />
         
 
         </Route>

@@ -57,7 +57,7 @@ export default function ManProduct() {
               <p>{data.title}</p>
               <div className="buttons_div">
                 <button className="buttons">
-                  <IoCartOutline size={28} className="cart" onClick={()=> handleAddToCart(data.id)}/>
+                  <IoCartOutline size={28} className="cart"/>
                 </button>
                 <button className="buttons">
                   <IoMdHeart size={28} className="like" />

@@ -1,6 +1,6 @@
 import { useState } from "react";
 import styled from "styled-components";
-import { Link, useLocation, useNavigate } from "react-router-dom";
+import { Link,  useNavigate } from "react-router-dom";
 import { BsCart4 } from "react-icons/bs";
 import { FcLike } from "react-icons/fc";
 import { FaRegUserCircle } from "react-icons/fa";
@@ -9,7 +9,7 @@ export default function NavBar() {
   const [open, setOpen] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const navigate = useNavigate();
-  const location = useLocation();
+
 
   const loggedInUser = JSON.parse(localStorage.getItem("loggedInUser"));
 
@@ -100,7 +100,7 @@ export default function NavBar() {
             WishList
           </Link>
          </div>
-          <div><FcLike size={20} /></div>
+          <div><FcLike size={20} onClick={() => navigate("/wish")} /></div>
          </div>
 
           <div className="icon_title">
@@ -110,7 +110,7 @@ export default function NavBar() {
           </Link>
            </div>
           <div>
-            <BsCart4 size={20} color="white"/>
+            <BsCart4 size={20} color="white" onClick={() => navigate("/cart")}/>
           </div>
           </div>
 
@@ -133,7 +133,7 @@ export default function NavBar() {
           )}
           </div>
          <div>
-           <FaRegUserCircle size={20} color="white" />
+           <FaRegUserCircle size={20} color="white" onClick={() => navigate("/")} />
          </div>
          </div>
         </div>

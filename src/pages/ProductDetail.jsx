@@ -4,7 +4,8 @@ import { IoMdHeart } from "react-icons/io";
 import { IoCartOutline } from "react-icons/io5";
 import { useNavigate, useParams } from "react-router-dom";
 import styled from "styled-components";
-import { handleAddToCart } from "../components/CartFunction";
+import CartPage from "./CartPage";
+// import { handleAddToCart } from "../components/CartFunction";
 
 export default function ProductDetail() {
   const { id } = useParams();
@@ -55,7 +56,7 @@ export default function ProductDetail() {
           </div>
           <div className="div_2">
             <h1 className="product_heading"> ₹{product.price}</h1>
-            <button className="Add_to_cart" onClick={()=>handleAddToCart(product.id)}>Add To Cart</button>
+            <button className="Add_to_cart" >Add To Cart</button>
 
             <p>{product.description}</p>
           </div>
@@ -93,31 +94,7 @@ export default function ProductDetail() {
             </div>
           ))}
         </div>
-
-        {/* <div className="products">
-  {products.map((data) => (
-    <div key={data.id} className="product_container">
-      <img
-        src={data.images?.[0] || "https://via.placeholder.com/150"}
-        alt={data.title}
-        width="150"
-        height="180"
-        onClick={() => navigate(`/product/${data.id}`)}
-        onError={(e) => (e.target.src = "https://via.placeholder.com/150")}
-      />
-      <p>₹{data.price}</p>
-      <p>{data.title}</p>
-      <div className="buttons_div">
-        <button className="buttons">
-          <IoCartOutline size={28} className="cart" />
-        </button>
-        <button className="buttons">
-          <IoMdHeart size={28} className="like" />
-        </button>
-      </div>
-    </div>
-  ))}
-</div> */}
+  
 
       </div>
     </Root>
